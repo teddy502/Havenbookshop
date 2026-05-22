@@ -1,5 +1,6 @@
-- [ ] Add/verify environment variables for frontend <-> backend direct fetch
-- [ ] Ensure backend CORS matches frontend origin
-- [ ] Run lint/build checks for both client and server
-- [ ] If any issues appear, fix TS/Next/Express configuration accordingly
-
+- [x] Understand current Admin Dashboard issues: hidden writings + currency formatting
+- [x] Update `client/app/admin/dashboard/page.tsx` to:
+  - [x] Ensure the dashboard revenue/total text uses clearer (darker) text colors
+  - [x] Replace all `$...` displays with Ksh currency (Ksh label + formatted numbers)
+- [x] Ensure items totals, revenue stats, table totals, and modal totals all show Ksh
+- [x] Lint check: no errors (warning
